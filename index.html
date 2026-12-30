@@ -1,0 +1,70 @@
+<!-- Index.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, 
+                    initial-scale=1.0">
+    <title>Gerador de Lorem Ipsum</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <h1>Gerador de Lorem Ipsum</h1>
+    </header>
+    <main>
+        <div class="options">
+            <div class="paragraphs">
+                <label for="paragraphs">
+                    Parágrafos:
+                </label>
+                <input type="range" id="paragraphs" min="1" max="50" value="1">
+                <span id="paragraphsValue">
+                    1
+                </span>
+            </div>
+            <div class="words">
+                <label for="words">
+                    Palavras por Parágrafo:
+                </label>
+                <input type="range" id="words" min="1" max="100" value="10">
+                <span id="wordsValue">
+                    10
+                </span>
+            </div>
+            <div class="tags">
+                <label for="tags">
+                    Tag:
+                </label>
+                <select id="tags">
+                </select>
+            </div>
+            <div class="include">
+                <label for="include">
+                    Incluir HTML:
+                </label>
+                <select id="include">
+                    <option value="Sim">
+                        Sim
+                    </option>
+                    <option value="Nao">
+                        Não
+                    </option>
+                </select>
+            </div>
+            <button id="generate">
+                Gerar Lorem Ipsum
+            </button>
+        </div>
+        <div class="output">
+
+            <!-- O texto Lorem Ipsum será
+                 exibido aqui -->
+        </div>
+    </main>
+    <script src="script.js">  </script>
+</body>
+
+</html>
